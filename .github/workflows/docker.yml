@@ -23,4 +23,4 @@ jobs:
         with:
           context: ./proyecto
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/Proyecto_Docker:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/proyecto_docker:latest
