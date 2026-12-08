@@ -1,0 +1,25 @@
+services:
+  YisusDb:
+    image: postgres:latest
+    container_name: ${POSTEGRES_CONTAINER_POSTGRE}
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "${POSTGRES_PORT}:5432"
+    networks:
+      - IUJO-FAST
+
+  jisusDbadmin:
+    image: elestio/pgadmin:latest
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD}
+    ports:
+      - "${pgadmin_port}:80"
+    depends_on:
+      - YisusDb
+    networks:
+      - IUJO-FAST
+
+networks:
+  IUJO-FAST:

@@ -1,0 +1,40 @@
+{
+  "name": "api15112025",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "start:dev": "nodemon src/app.js",
+    "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate dev",
+    "prisma:studio": "npx prisma studio",
+    "prisma:reset": "npx prisma migrate reset"
+  },
+  "keywords": [],
+  "author": "Zedmous",
+  "license": "ISC",
+  "description": "API REST construida con **Node.js** y **Express**, organizada por capas (`servidor`, `rutas`, `controladores`, `servicios`, `validators`). Utiliza **Prisma** como ORM para la gestión de base de datos con **PostgreSQL**. Actualmente expone endpoints CRUD completos para usuarios, roles y test, con validaciones implementadas usando **express-validator**.",
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.0",
+    "prisma": "^6.19.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zedmous/iujo-backend-foc-2025-2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zedmous/iujo-backend-foc-2025-2/issues"
+  },
+  "homepage": "https://github.com/Zedmous/iujo-backend-foc-2025-2#readme"
+}
